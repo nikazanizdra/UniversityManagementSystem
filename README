@@ -1,0 +1,59 @@
+# University Management System
+
+Консольна система управління університетом, написана мовою Java.
+
+## Можливості
+
+- CRUD студентів
+- CRUD викладачів
+- CRUD курсів
+- Зарахування студентів
+- Виставлення оцінок
+- Обчислення GPA
+- Транскрипт студента
+- Пошук студентів
+- Bubble Sort
+- Фільтрація студентів
+- Фільтрація курсів
+- Список неоплачених курсів
+- Top-N студентів за GPA
+
+## Структура проєкту
+
+```
+src/
+ └── university/
+      ├── Main.java
+      ├── entities/
+      │    ├── Course.java
+      │    ├── Enrollment.java
+      │    ├── Person.java
+      │    ├── Student.java
+      │    └── Teacher.java
+      ├── enums/
+      │    ├── Grade.java
+      │    ├── StudentStatus.java
+      │    └── TeacherPosition.java
+      ├── interfaces/
+      │    └── Payable.java
+      ├── services/
+      │    ├── CourseService.java
+      │    ├── EnrollmentService.java
+      │    ├── StudentService.java
+      │    └── TeacherService.java
+      └── util/
+           └── GPAUtils.java
+```
+
+## Використані технології
+
+- Java
+- IntelliJ IDEA
+- Git
+- GitHub
+
+## Запуск
+
+1. Відкрити проєкт у IntelliJ IDEA.
+2. Запустити Main.java.
+3. Керувати програмою через консоль.
